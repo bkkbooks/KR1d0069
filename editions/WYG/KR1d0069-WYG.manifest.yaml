@@ -1,0 +1,46 @@
+canonical_identifier: bkk:krp/KR1d0069/WYG/v1
+canonical_location: https://kanripo.org/bkk/KR1d0069/WYG/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 深衣考
+  date: '2015-08-24 22:10:54.134198'
+  source:
+    repository: kanripo
+    path: KR1d0069
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR1d0069_000-WYG.yaml, hash: 'sha256:c84e7951d15d7d1f3347386cddb096073261ab38e477475272eb71d236324950'}
+  - {seq: 1, filename: KR1d0069_001-WYG.yaml, hash: 'sha256:6daa79086ecec870ecdcc44eb614bfb7bd73e053a579d40ada61bc75019d7519'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR1d0069_000-WYG.markers.yaml, hash: 'sha256:74ab69452dd4e2fa60bfc84eef198468ab1bcb5dd107b0f3101191c03a1a64f4'}
+  - {seq: 1, role: markers, filename: assets/KR1d0069_001-WYG.markers.yaml, hash: 'sha256:7d1b616cd4f16aed02584aaf03bf0072e1283a95912a346c9ce83f19bfb2b093'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR1d0069_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 697
+  label: juan 000
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR1d0069_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 4950
+  label: juan 001
+  type: section
+  level: 1
+hash: sha256:e78ead1ac3740997f331ffcf4cecff9c44f909d25dcc27d32edc253450584a0b
