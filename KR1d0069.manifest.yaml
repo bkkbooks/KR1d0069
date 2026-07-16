@@ -23,8 +23,8 @@ assets:
   - {seq: 0, filename: KR1d0069_000.yaml, hash: 'sha256:297b36323f0e5bdcd2ed8adb70152097beb2a6b2697fac61f89bd916ab5785b8'}
   - {seq: 1, filename: KR1d0069_001.yaml, hash: 'sha256:a07abb39a41f7c26cec7238b12d258466a28bc5376d76d756461e92f6893e150'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR1d0069_000.markers.yaml, hash: 'sha256:24ef1a986e43f77492339afc559239aef76f24dd460ac894bc831d1662eea9a2'}
-  - {seq: 1, role: markers, filename: assets/KR1d0069_001.markers.yaml, hash: 'sha256:d5559146c815620ce48f12178b2c369bb5d65b52af364671addb963a8fac819a'}
+  - {seq: 0, role: markers, filename: assets/KR1d0069_000.markers.yaml, hash: 'sha256:12e0a20dda3a38259af23ef6907b9f6c41416e9ca3eab09e74c343114c87d71c'}
+  - {seq: 1, role: markers, filename: assets/KR1d0069_001.markers.yaml, hash: 'sha256:ef20efb092bd05513da563a2e06775c4ed73eecc16e23e1968e55e0b1574282b'}
 table_of_contents:
 - ref:
     seq: 0
@@ -46,7 +46,7 @@ table_of_contents:
   label: 深衣考
   type: section
   level: 1
-hash: sha256:32a428bf131151c34452dd327fc3b9ae7f986a24573705f80aa553a0e67eb678
+hash: sha256:593004702ebf00050e3363b381a620260c2c0cccb812a6df937291706cd0b599
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
